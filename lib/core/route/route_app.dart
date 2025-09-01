@@ -1,17 +1,12 @@
 import 'package:dio/dio.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:get/get_core/src/get_main.dart';
+import 'package:get/get_navigation/get_navigation.dart';
 import 'package:get/get_navigation/src/routes/get_route.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:sharecars/core/api/dio_consumer.dart';
 import 'package:sharecars/core/route/route_name.dart';
 import 'package:sharecars/core/service/locator_ser.dart';
-import 'package:sharecars/features/auth/data/data_source/auth_local_data_source.dart';
-import 'package:sharecars/features/auth/data/data_source/auth_remote_data_source.dart';
-import 'package:sharecars/features/auth/presentation/view/verfiy_number_phone.dart';
-import 'package:sharecars/features/booking_user_in_trip/data/data_source/booking_user_trip_remote_data.dart';
-import 'package:sharecars/features/booking_user_in_trip/data/repo/booking_users_in_trip_repo_imp.dart';
-import 'package:sharecars/features/booking_user_in_trip/presantion/manger/cubit/booking_user_in_trip_cubit.dart';
-import 'package:sharecars/features/booking_user_in_trip/presantion/view/booking_user_in_trip.dart';
 import 'package:sharecars/features/home/preantion/manger/cubit/home_nav_cubit_cubit.dart';
 import 'package:sharecars/features/maps/data/data_source/maps_data_source.dart';
 import 'package:sharecars/features/maps/data/repo/map_repo.dart';
@@ -21,8 +16,6 @@ import 'package:sharecars/features/maps/presantion/manger/push_ride_map/map_cubi
 import 'package:sharecars/features/maps/presantion/view/pick_location.dart';
 import 'package:sharecars/features/maps/presantion/view/route_map_view.dart';
 import 'package:sharecars/features/maps/presantion/view/search_ride_map.dart';
-import 'package:sharecars/features/onboarding/ui/manger/cubit/onboarding_cubit.dart';
-import 'package:sharecars/features/onboarding/ui/onboarding.dart';
 import 'package:sharecars/features/profiles/data/date_source/profile_remote_date_source.dart';
 import 'package:sharecars/features/splash_view/presentaion/manger/cubit/splash_view_cubit.dart';
 import 'package:sharecars/features/test/my_test.dart';
@@ -244,6 +237,7 @@ GetPage(
   ),
 
   // home
+
   GetPage(
     name: RouteName.home,
     page: () => MultiBlocProvider(
@@ -270,5 +264,7 @@ GetPage(
       ],
       child: const Home(), // Home الآن لا يحتاج لأي BlocProvider داخلي
     ),
-  ),
+  ), 
+
+  
 ];

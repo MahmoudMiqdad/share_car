@@ -1,5 +1,6 @@
 class ApiEndPoint {
-  static const baserUrl = "http://192.168.43.81:8000/api";
+  static const baserUrl = "http://10.158.96.103:8000/api";
+  // static const baserUrl = "http://192.168.118.103:8000/api/";
 
   static const mapsOpenRouteServices =
       "https://api.openrouteservice.org/v2/directions/driving-car/geojson";
@@ -17,14 +18,10 @@ class ApiEndPoint {
   static const verifydriver = "$profile/verify/driver";
   static const rateUser = "$profile/rate";
 
-//  trips endpoint
+  // trips endpoint
   static const rides = "$baserUrl/rides";
   static const createRide = "$rides/create-with-route";
-  static const search = "$rides/search"; 
-  
-
-  // epy
-  static const getbalance = "$baserUrl/wallet/balance";
+  static const search = "$rides/search";
 }
 
 class ApiKey {
@@ -77,14 +74,13 @@ class ApiKey {
   static const mechanicCardPic = "mechanic_card_pic";
 
   // Comments
-
   static const name = "name";
   static const comments = "comments";
   static const comment = "comment";
   static const commenter = "commenter";
   static const createdAt = "created_at";
 
-  // rides crate
+  // rides create
   static const pickupAddress = "pickup_address";
   static const destinationAddress = "destination_address";
   static const departureTime = "departure_time";
@@ -108,12 +104,8 @@ class ApiKey {
   static const shareFactor = "share_factor";
   static const features = "features";
 
-// search trip
+  // search trip
   static const sourceAddress = "source_address";
   static const departureDate = "departure_date";
   static const seatsRequired = "seats_required";
-  static const sourcelat = "source_lat";
-  static const sourcelng = "source_lng";
-  static const destlat = "dest_lat";
-  static const destlng = "dest_lng";
 }

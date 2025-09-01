@@ -1,10 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:get/get.dart';
-import 'package:get/get_core/src/get_main.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:sharecars/core/api/dio_consumer.dart';
+import 'package:sharecars/core/service/locator_ser.dart';
 import 'package:sharecars/core/them/my_colors.dart';
-import 'package:sharecars/features/e_pay/data/data_source/e_pay_remote_data_source.dart';
-import 'package:sharecars/features/e_pay/data/repo/e_pay_repo_im.dart';
+import 'package:sharecars/features/home/preantion/manger/cubit/home_nav_cubit_cubit.dart';
 import 'package:sharecars/features/home/preantion/view/widget/home_appbar.dart';
 import 'package:sharecars/features/home/preantion/view/widget/home_botom_nav_bar.dart';
 import 'package:sharecars/features/home/preantion/view/widget/home_drawer.dart';

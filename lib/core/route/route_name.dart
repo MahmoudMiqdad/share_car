@@ -34,6 +34,11 @@ class RouteName {
   // trip me
   static const tripMeList = "/tripMeList";
 
+  // trip search 
+ static const tripSearch = "/tripSearch";
+//chat
+static const chatListScreen = "/ChatListScreen";
+static const chatScreen = "/ChatScreen";
   // trip search
   static const tripSearch = "/tripSearch";
   static const tripSearchList = "/tripSearchlist";
@@ -44,3 +49,4 @@ class RouteName {
 
   static const bookingUserInTrip = "/BookingUserINTrip";
 }
+  
